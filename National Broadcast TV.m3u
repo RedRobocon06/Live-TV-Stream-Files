@@ -56,7 +56,7 @@ https://247wlive.foxweather.com/stream/index.m3u8
 http://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
 #EXTINF:0 tvg-id="My.Network.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1200px-MyNetworkTV_2D_Logo.svg.png" group-title="USA (Eastern)",06.01 - MyNetworkTV
 
-#EXTINF:0 tvg-id="get.us2" tvg-logo="https://images.prismic.io/gettv/aZX-m8FoBIGEgiJX_great_logo_magenta_no_ET.png?auto=format%2Ccompress&rect=0%2C109%2C1500%2C488&w=1500&h=488&q=85" group-title="USA (Eastern)",06.02 - Great
+#EXTINF:0 tvg-id="Great.Entertainment.Television.us2" tvg-logo="https://images.prismic.io/gettv/aZX-m8FoBIGEgiJX_great_logo_magenta_no_ET.png?auto=format%2Ccompress&rect=0%2C109%2C1500%2C488&w=1500&h=488&q=85" group-title="USA (Eastern)",06.02 - Great
 https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
 #EXTINF:0 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fa/Game_Show_Central.svg/revision/latest/scale-to-width-down/676?cb=20210629160000" group-title="USA (Eastern)",06.03 - Game Show Central
 https://pb-bunear28tuvaw.akamaized.net/v1/gsn_gameshowchannnel_1/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -148,7 +148,7 @@ https://cdn.jwplayer.com/live/broadcast/Zog5LNPx.m3u8
 https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/KDE4QuRf/live.isml/.m3u8
 #EXTINF:0 tvg-id="Positiv.TV.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/82/Positiv_TV_Network_Logo.png" group-title="USA (Eastern)",17.04 - Positiv
 https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/Li6bEKBl/live.isml/.m3u8
-#EXTINF:0 tvg-id="Enlace.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Enlace_Televisi%C3%B3n_logo.svg/100px-Enlace_Televisi%C3%B3n_logo.svg.png" group-title="USA (Eastern)",17.05 - Enlace
+#EXTINF:0 tvg-id="Enlace.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Enlace_Televisi%C3%B3n_logo.svg/120px-Enlace_Televisi%C3%B3n_logo.svg.png" group-title="USA (Eastern)",17.05 - Enlace
 https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/CynjLVCI/live.isml/.m3u8
 
 #EXTINF:0 tvg-id="Telemundo.Satellite.Feed.us2" tvg-logo="https://i.imgur.com/0fbIM3o.png" group-title="USA (Eastern)",18.01 - Telemundo
