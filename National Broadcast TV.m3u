@@ -19,7 +19,7 @@ https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
 #EXTINF:0 tvg-id="Dabl.us2" tvg-logo="https://i.imgur.com/x0JzXdF.png" group-title="USA (Eastern)",02.03 - Dabl
 
 #EXTINF:0 tvg-id="Comedy.Central.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/1920px-Comedy_Central_2018.svg.png" group-title="USA (Eastern)",02.04 - Comedy Central
-https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8
+
 #EXTINF:0 tvg-id="CBS.News.National.Stream.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/CBS_News_2020_%28Stacked_II%29.svg/960px-CBS_News_2020_%28Stacked_II%29.svg.png" group-title="USA (Eastern)",02.05 - CBS News
 https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
 #EXTINF:0 tvg-id="CBS.Sports.Network.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/CBS_Sports_Network_2021.svg/799px-CBS_Sports_Network_2021.svg.png" group-title="USA (Eastern)",02.06 - CBS Sports Network
@@ -36,21 +36,23 @@ https://pb-o6czxr182vtiv.akamaized.net/master.m3u8
 
 #EXTINF:0 tvg-id="CW.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/The_CW.svg/1200px-The_CW.svg.png" group-title="USA (Eastern)",04.01 - The CW
 
-#EXTINF:0 tvg-id="Cartoon.Network.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/330px-Cartoon_Network_2010_logo.svg.png" group-title="USA (Eastern)",04.02 - Cartoon Network
-
-#EXTINF:0 tvg-id="CW.Plus.East.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a7/2021_The_CW_Plus_Logo.png" group-title="USA (Eastern)",04.03 - The CW Plus
+#EXTINF:0 tvg-id="Cartoon.Network.HD.us2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cartoon_Network_extended_logo_2010.svg/960px-Cartoon_Network_extended_logo_2010.svg.png" group-title="USA (Eastern)",04.02 - Cartoon Network
+https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
+#EXTINF:0 tvg-id="CW.Plus.East.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a7/2021_The_CW_Plus_Logo.png" group-title="USA (Eastern)",04.03 - The CW+
 
 #EXTINF:0 tvg-id="AdultSwim.com.Cartoon.Network.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="USA (Eastern)",04.04 - Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:0 tvg-id="CNN.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/1280px-CNN.svg.png" group-title="USA (Eastern)",04.05 - CNN
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg/960px-Fox_Broadcasting_Company_logo_%282019%29.svg.png" group-title="USA (Eastern)",05.01 - Fox
 
-#EXTINF:0 tvg-id="FOX.SOUL.us2" tvg-logo="https://foxsoul.tv/img/foxsoul-logo.png" group-title="USA (Eastern)",05.02 - Fox Soul
-https://aegis-cloudfront-1.tubi.video/0c4bd880-76cc-4000-b9cb-8edabeb88daa/index.m3u8
-#EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Fox-weather-logo-stacked-color.svg/960px-Fox-weather-logo-stacked-color.svg.png" group-title="USA (Eastern)",05.03 - Fox Weather
+#EXTINF:0 tvg-id="" tvg-logo="https://pbs.twimg.com/media/HXSGx0cWIAEzhrY?format=jpg&name=large" group-title="USA (Eastern)",05.02 - Fox+
+
+#EXTINF:0 tvg-id="FOX.SOUL.us2" tvg-logo="https://foxsoul.tv/img/foxsoul-logo.png" group-title="USA (Eastern)",05.03 - Fox Soul
+https://foxsoul-vizio.amagi.tv/playlist.m3u8
+#EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Fox-weather-logo-stacked-color.svg/960px-Fox-weather-logo-stacked-color.svg.png" group-title="USA (Eastern)",05.04 - Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
-#EXTINF:0 tvg-id="Fox.News.Channel.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/800px-Fox_News_Channel_logo.svg.png" group-title="USA (Eastern)",05.04 - Fox News Channel
+#EXTINF:0 tvg-id="Fox.News.Channel.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/800px-Fox_News_Channel_logo.svg.png" group-title="USA (Eastern)",05.05 - Fox News Channel
 http://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
 #EXTINF:0 tvg-id="My.Network.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1200px-MyNetworkTV_2D_Logo.svg.png" group-title="USA (Eastern)",06.01 - MyNetworkTV
 
@@ -69,11 +71,11 @@ https://pb-xp0ozx9lyqeiv.akamaized.net/BounceXL_US.m3u8
 #EXTINF:0 tvg-id="Grit.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/19/GRIT_TV_Logo.svg/960px-GRIT_TV_Logo.svg.png" group-title="USA (Eastern)",07.06 - Grit
 https://pb-7k9tqpp5wqdnj.akamaized.net/Grit_Xtra_US.m3u8
 #EXTINF:0 tvg-id="Laff.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Laff_%282025%29.svg/960px-Laff_%282025%29.svg.png" group-title="USA (Eastern)",07.07 - Laff
-
+https://amg01438-amg01438c45-vizio-us-9921.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0 tvg-id="Scripps.News.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a0/Scripps_News_logo.svg/500px-Scripps_News_logo.svg.png" group-title="USA (Eastern)",07.08 - Scripps News
 https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8
-#EXTINF:0 tvg-id="" tvg-logo="" group-title="USA (Eastern)",07.09 - Scripps Sports
-
+#EXTINF:0 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Scripps_Sports_Logo.webp/960px-Scripps_Sports_Logo.webp" group-title="USA (Eastern)",07.09 - Scripps Sports
+https://pb-diekcm5ed48kk.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-diekcm5ed48kk/Scripps_Sports_US.m3u8?ads.ads_cdn=ak&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=ak&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=US400221W2&ads.ssai_vendor=SSSLIVE&ads.us_privacy=%7BUS_PRIVACY%7D&pb_type=pb-diekcm5ed48kk_akamai
 #EXTINF:0 tvg-id="ROAR.TV.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Roar_%282025%29.svg/960px-Roar_%282025%29.svg.png" group-title="USA (Eastern)",08.01 - Roar
 https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
 #EXTINF:0 tvg-id="CHARGE!.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Charge%21_Logo_2020.svg/1920px-Charge%21_Logo_2020.svg.png" group-title="USA (Eastern)",08.03 - Charge!
@@ -86,16 +88,16 @@ https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 
 #EXTINF:0 tvg-id="Rewind.TV.us2" tvg-logo="https://rewindtv.com/wp-content/uploads/2021/08/RewindTV_logo_primary_white_withtagline-1024x313.png" group-title="USA (Eastern)",09.02 - Rewind TV
 
-#EXTINF:0 tvg-id="Quest.us2" tvg-logo="" group-title="USA (Eastern)",09.03 - Quest
+#EXTINF:0 tvg-id="Quest.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/85/Quest_logo.png" group-title="USA (Eastern)",09.03 - Quest
 
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/True_Crime_Network_logo.svg/960px-True_Crime_Network_logo.svg.png" group-title="USA (Eastern)",09.04 - True Crime Network
 
 #EXTINF:0 tvg-id="The.Grio.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/The_Grio.svg/960px-The_Grio.svg.png" group-title="USA (Eastern)",10.01 - TheGrio
-
+https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 #EXTINF:0 tvg-id="Me.TV.Network.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/55/MeTV_Logo.svg/1920px-MeTV_Logo.svg.png" group-title="USA (Eastern)",11.01 - MeTV
 
 #EXTINF:0 tvg-id="MeTV.Toons.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/800px-MeTV_Toons.png" group-title="USA (Eastern)",11.02 - MeTV Toons
-
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
 #EXTINF:0 tvg-id="MeTV.Plus.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/MeTV%2B_%282021%29.png/800px-MeTV%2B_%282021%29.png" group-title="USA (Eastern)",11.03 - MeTV+
 
 #EXTINF:0 tvg-id="Catchy.Comedy.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Catchy_Comedy_logo.svg/600px-Catchy_Comedy_logo.svg.png" group-title="USA (Eastern)",11.04 - Catchy Comedy
@@ -103,11 +105,11 @@ https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 #EXTINF:0 tvg-id="Heroes.and.Icons.Network.SD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/9e/Heroes_%26_Icons_logo.svg/442px-Heroes_%26_Icons_logo.svg.png" group-title="USA (Eastern)",11.05 - Heroes & Icons
 
 #EXTINF:0 tvg-id="Movies!.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Movies_logo.png" group-title="USA (Eastern)",11.06 - Movies!
-
+https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
 #EXTINF:0 tvg-id="Start.TV.Network.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/06/Start_TV_logo.svg/679px-Start_TV_logo.svg.png" group-title="USA (Eastern)",11.07 - Start TV
 
 #EXTINF:0 tvg-id="Story.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e1/Story_television_logo.png" group-title="USA (Eastern)",11.08 - Story Television
-https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8
+https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png" group-title="USA (Eastern)",12.01 - Heartland
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8
 #EXTINF:0 tvg-id="" tvg-logo="https://www.tablotv.com/wp-content/uploads/2026/04/Hasbro-Legends.png" group-title="USA (Eastern)",12.02 - Hasbro Legends
@@ -119,7 +121,7 @@ https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b
 #EXTINF:0 tvg-id="RevN.us2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Rev%27n_Action_%282026%29.png/revision/latest/scale-to-width-down/800?cb=20260508131659" group-title="USA (Eastern)",12.05 - Rev'n Action
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8
 #EXTINF:0 tvg-id="BUZZR.Stream.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Buzzr_logo.svg/960px-Buzzr_logo.svg.png" group-title="USA (Eastern)",13.01 - Buzzr
-https://apollo.production-public.tubi.io/live/buzzr-KU8lhO.m3u8
+https://buzzr-vizio.amagi.tv/playlist.m3u8
 #EXTINF:0 tvg-id="" tvg-logo="https://kathyharrisbooks.com/wp-content/uploads/2010/11/logo.png" group-title="USA (Eastern)",14.01 - The Country Network
 https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist720p.m3u8
 #EXTINF:0 tvg-id="QVC.HD.us2" tvg-logo="https://i.imgur.com/CkIxX82.png" group-title="USA (Eastern)",15.01 - QVC
@@ -131,7 +133,7 @@ https://pbs.lls.cdn.pbs.org/est/index.m3u8
 #EXTINF:0 tvg-id="PBS.Kids.Stream.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_(2022).svg/960px-PBS_Kids_logo_(2022).svg.png" group-title="USA (Eastern)",16.02 - PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 #EXTINF:0 tvg-id="plex.tv.PBS.Retro.plex" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/544627ef-b613-4f03-86c9-037e51bd8747/dhjmwh7-2fb98933-71ed-43e8-8c15-f82ce8cdb0fc.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzU0NDYyN2VmLWI2MTMtNGYwMy04NmM5LTAzN2U1MWJkODc0N1wvZGhqbXdoNy0yZmI5ODkzMy03MWVkLTQzZTgtOGMxNS1mODJjZThjZGIwZmMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Jx8UeZfEm-f9Ijk-qRRGJIU8MASUfnGAYa-FVxqwHT0" group-title="USA (Eastern)",16.03 - PBS Retro
-
+https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0 tvg-id="Create.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Create_TV_network_logo.svg/330px-Create_TV_network_logo.svg.png" group-title="USA (Eastern)",16.04 - Create
 https://create.lls.pbs.org/index.m3u8
 #EXTINF:0 tvg-id="WORLD.Channel.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/World_Channel_2023.svg/500px-World_Channel_2023.svg.png" group-title="USA (Eastern)",16.05 - World
@@ -172,7 +174,7 @@ https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/06/Primo_TV_logo.png" group-title="USA (Eastern)",21.03 - Primo TV
 
 
-#EXTINF:0 tvg-id="Cartoon.Network.(Pacific).us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/330px-Cartoon_Network_2010_logo.svg.png" group-title="USA (Pacific)",04.02 - Cartoon Network (Pacific)
+#EXTINF:0 tvg-id="Cartoon.Network.(Pacific).us2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cartoon_Network_extended_logo_2010.svg/960px-Cartoon_Network_extended_logo_2010.svg.png" group-title="USA (Pacific)",04.02 - Cartoon Network (Pacific)
 
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="USA (Pacific)",04.04 - Adult Swim (Pacific)
 https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
@@ -195,3 +197,4 @@ https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/in
 
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Tvokids-logo.png/960px-Tvokids-logo.png" group-title="Canada",TVO Kids
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+
