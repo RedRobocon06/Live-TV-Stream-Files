@@ -61,12 +61,18 @@ https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
 #EXTINF:0 tvg-id="WCNY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/WCNY_logo_2019.svg/300px-WCNY_logo_2019.svg.png" group-title="USA",WCNY PBS (WCNY-DT1)
 
 
+#EXTINF:0 tvg-id="" tvg-logo="" group-title="USA",WEDQ PBS (WEDQ-DT4)
+https://wedqdt4.lls.pbs.org/wedqdt4-hls.m3u8
+
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/WETA_logo_%282022%29.svg/193px-WETA_logo_%282022%29.svg.png" group-title="USA",WETA PBS (WETA-DT1)
 
 #EXTINF:0 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f1/WETA_UK_2022.svg/revision/latest?cb=20250106035430" group-title="USA",WETA UK (WETA-DT2)
 https://wetadt2.lls.pbs.org/wetadt2-cmaf-hls.m3u8
 #EXTINF:0 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b4/WETA_Metro_2022.svg/revision/latest?cb=20250615014611" group-title="USA",WETA Metro (WETA-DT5)
 https://wetadt5.lls.pbs.org/wetadt5-cmaf-hls.m3u8
+
+#EXTINF:0 tvg-id="" tvg-logo="" group-title="USA",GPB Knowledge (WGTV-DT3)
+https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
 
 #EXTINF:0 tvg-id="WMPTDT1.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Maryland_Public_Television_2004_vector_logo.svg/800px-Maryland_Public_Television_2004_vector_logo.svg.png" group-title="USA",MPT PBS (WMPT-DT1)
 https://2-fss-2.streamhoster.com/pl_138/amlst:201814-1291584/playlist.m3u8
@@ -80,3 +86,11 @@ https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8
 
 
 #EXTINF:0 tvg-id="WSKG" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1f/WSKG-TV_logo.png" group-title="USA",WSKG PBS (WSKG-DT1)
+
+
+#EXTINF:0 tvg-id="WTTW" tvg-logo="" group-title="USA",WTTW PBS (WTTW-DT1)
+http://68.251.105.81:5004/auto/v11.1
+#EXTINF:0 tvg-id="" tvg-logo="" group-title="USA",WTTW Prime (WTTW-DT2)
+http://68.251.105.81:5004/auto/v11.2
+#EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Create_TV_network_logo.svg/800px-Create_TV_network_logo.svg.png" group-title="USA",WTTW Create (WTTW-DT3)
+http://68.251.105.81:5004/auto/v11.3
