@@ -34,7 +34,7 @@ http://173.225.32.123/Cozi-2358/index.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:0 tvg-id="NBC.True.CRMZ.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/NBC_True_CRMZ.png" group-title="USA (Eastern)",03.05 - True CRMZ
 https://pb-kdyzf3w51y7oz.akamaized.net/master.m3u8
-#EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/NBC_News_%282023%29.svg/960px-NBC_News_%282023%29.svg.png" group-title="USA (Eastern)",03.06 - NBC News
+#EXTINF:0 tvg-id="plex.tv.NBC.News.NOW.plex" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/NBC_News_%282023%29.svg/960px-NBC_News_%282023%29.svg.png" group-title="USA (Eastern)",03.06 - NBC News
 https://pb-o6czxr182vtiv.akamaized.net/master.m3u8
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/NBCSN_2025.svg/960px-NBCSN_2025.svg.png" group-title="USA (Eastern)",03.07 - NBCSN
 
@@ -46,7 +46,7 @@ https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
 https://pb-bunear28tuvaw.akamaized.net/v1/gsn_gameshowchannnel_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:0 tvg-id="ION.Television.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png" group-title="USA (Eastern)",05.01 - Ion
 https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
-#EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ion_Plus_2024.svg/960px-Ion_Plus_2024.svg.png" group-title="USA (Eastern)",05.03 - Ion Plus
+#EXTINF:0 tvg-id="plex.tv.ION.Plus.plex" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ion_Plus_2024.svg/960px-Ion_Plus_2024.svg.png" group-title="USA (Eastern)",05.03 - Ion Plus
 https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8
 #EXTINF:0 tvg-id="ION.Mystery.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ION_Mystery_logo.svg/960px-ION_Mystery_logo.svg.png" group-title="USA (Eastern)",05.04 - Ion Mystery
 https://pb-usmbvsgwcg8pc.akamaized.net/Ion_Mystery_US.m3u8
@@ -58,7 +58,7 @@ https://pb-7k9tqpp5wqdnj.akamaized.net/Grit_Xtra_US.m3u8
 https://amg01438-amg01438c45-vizio-us-9921.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0 tvg-id="Scripps.News.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a0/Scripps_News_logo.svg/500px-Scripps_News_logo.svg.png" group-title="USA (Eastern)",05.08 - Scripps News
 https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8
-#EXTINF:0 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Scripps_Sports_Logo.webp/960px-Scripps_Sports_Logo.webp" group-title="USA (Eastern)",05.09 - Scripps Sports
+#EXTINF:0 tvg-id="plex.tv.Scripps.Sports.Network.plex" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Scripps_Sports_Logo.webp/960px-Scripps_Sports_Logo.webp" group-title="USA (Eastern)",05.09 - Scripps Sports
 https://pb-diekcm5ed48kk.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-diekcm5ed48kk/Scripps_Sports_US.m3u8?ads.ads_cdn=ak&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=ak&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=US400221W2&ads.ssai_vendor=SSSLIVE&ads.us_privacy=%7BUS_PRIVACY%7D&pb_type=pb-diekcm5ed48kk_akamai
 #EXTINF:0 tvg-id="ROAR.TV.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Roar_%282025%29.svg/960px-Roar_%282025%29.svg.png" group-title="USA (Eastern)",06.01 - Roar
 https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
@@ -88,7 +88,7 @@ https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 
 #EXTINF:0 tvg-id="FOX.SOUL.us2" tvg-logo="https://foxsoul.tv/img/foxsoul-logo.png" group-title="USA (Eastern)",08.03 - Fox Soul
 https://foxsoul-vizio.amagi.tv/playlist.m3u8
-#EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Fox-weather-logo-stacked-color.svg/960px-Fox-weather-logo-stacked-color.svg.png" group-title="USA (Eastern)",08.04 - Fox Weather
+#EXTINF:0 tvg-id="plex.tv.FOX.Weather.plex" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Fox-weather-logo-stacked-color.svg/960px-Fox-weather-logo-stacked-color.svg.png" group-title="USA (Eastern)",08.04 - Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
 #EXTINF:0 tvg-id="Fox.News.Channel.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/800px-Fox_News_Channel_logo.svg.png" group-title="USA (Eastern)",08.05 - Fox News Channel
 http://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
@@ -110,7 +110,7 @@ https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
 
 #EXTINF:0 tvg-id="Story.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e1/Story_television_logo.png" group-title="USA (Eastern)",09.08 - Story Television
 https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8
-#EXTINF:0 tvg-id="plex.tv.Heartland.plex" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png" group-title="USA (Eastern)",10.01 - Heartland
+#EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png" group-title="USA (Eastern)",10.01 - Heartland
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8
 #EXTINF:0 tvg-id="plex.tv.Hasbro.Legends.plex" tvg-logo="https://www.tablotv.com/wp-content/uploads/2026/04/Hasbro-Legends.png" group-title="USA (Eastern)",10.02 - Hasbro Legends
 https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
@@ -185,13 +185,13 @@ https://pbs.lls.cdn.pbs.org/pst/index.m3u8
 
 #EXTINF:0 tvg-id="" tvg-logo="https://uploads-ssl.webflow.com/58bc812f0a7c9e445e1dc555/60be78a4119ed3b4d0746fd6_CBC-Television-Logo.png" group-title="Canada",CBC
 
-#EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Citytv_logo.svg/1920px-Citytv_logo.svg.png" group-title="Canada",CityTV
+#EXTINF:0 tvg-id="CityTv.ca2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Citytv_logo.svg/1920px-Citytv_logo.svg.png" group-title="Canada",CityTV
 
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/CTV_logo_2018.svg/1920px-CTV_logo_2018.svg.png" group-title="Canada",CTV
 
 #EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Global_Television_Network_Logo.svg/240px-Global_Television_Network_Logo.svg.png" group-title="Canada",Global
 
-#EXTINF:0 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Knowledge_Network_2012.svg/960px-Knowledge_Network_2012.svg.png" group-title="Canada",Knowledge Network
+#EXTINF:0 tvg-id="Knowledge.Network.ca2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Knowledge_Network_2012.svg/960px-Knowledge_Network_2012.svg.png" group-title="Canada",Knowledge Network
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
 #EXTINF:0 tvg-id="TVO.ca2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/TVO_logo.svg/1200px-TVO_logo.svg.png" group-title="Canada",TVO
 
