@@ -110,9 +110,9 @@ https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
 
 #EXTINF:0 tvg-id="Story.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e1/Story_television_logo.png" group-title="USA (Eastern)",09.08 - Story Television
 https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8
-#EXTINF:0 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png" group-title="USA (Eastern)",10.01 - Heartland
+#EXTINF:0 tvg-id="plex.tv.Heartland.plex" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png" group-title="USA (Eastern)",10.01 - Heartland
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8
-#EXTINF:0 tvg-id="" tvg-logo="https://www.tablotv.com/wp-content/uploads/2026/04/Hasbro-Legends.png" group-title="USA (Eastern)",10.02 - Hasbro Legends
+#EXTINF:0 tvg-id="plex.tv.Hasbro.Legends.plex" tvg-logo="https://www.tablotv.com/wp-content/uploads/2026/04/Hasbro-Legends.png" group-title="USA (Eastern)",10.02 - Hasbro Legends
 https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
 #EXTINF:0 tvg-id="RETRO.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/RetroTV_logo.png" group-title="USA (Eastern)",10.03 - Retro TV
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/retro/index.m3u8
